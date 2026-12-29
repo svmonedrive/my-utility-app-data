@@ -1,5 +1,14 @@
 [
   {
+    "id": 31,
+    "symbol": "BANDHANBNK",
+    "buyDate": "15-Dec-2026",
+    "buyPrice": 152,
+    "quantity": 328,
+    "sellDate": "",
+    "sellPrice": null
+  },
+  {
     "id": 30,
     "symbol": "BANDHANBNK",
     "buyDate": "29-Dec-2026",
